@@ -30,9 +30,9 @@ process and content state while honoring reduced-motion preferences.
 
 The homepage survey also demonstrates live questionnaire logic: Q2 pipes a
 selected brand into Q3, and the Q3 rating controls whether the pricing or
-open-text follow-up branch is shown. Use-case detail pages rotate through three
-study-specific question cards. Every feature detail page has its own contextual
-mini-interface rather than a shared generic hero graphic.
+open-text follow-up branch is shown. Use-case detail pages show three study-specific question cards. Readers can
+browse these and the feature examples with Previous, Next, or horizontal
+scrolling. The previews stay still until a reader moves them.
 
 ## Preview and themes
 
@@ -54,7 +54,7 @@ content or shared navbar template.
 - `subpage-v2.css` — shared editorial system for use-case and feature detail pages
 - `features.html` — Features: AI generation, 18 question types (+ Hybrid spotlight grid),
   logic & flow, editor & control, translations, results & export
-- `contact.html` — Contact: form (not wired), side info cards, FAQ
+- `contact.html` — Contact: embedded early-access survey, onboarding details, and FAQ
 - `styles.css` — shared brand foundations and layout primitives
 
 ## Brand source (light theme — current)
