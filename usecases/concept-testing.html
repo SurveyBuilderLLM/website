@@ -22,14 +22,14 @@
 <title>Concept testing Survey Software | Aayvu</title>
 <link rel="icon" type="image/svg+xml" href="../assets/logo/aayvu-mark.svg">
 <script src="../theme.js?v=1"></script>
-<link rel="stylesheet" href="../styles.css?v=brand-1">
+<link rel="stylesheet" href="../styles.css?v=nav-7">
 <link rel="stylesheet" href="../theme.css?v=2">
-<link rel="stylesheet" href="../home-v3.css?v=18">
-<link rel="stylesheet" href="../subpage-v2.css?v=17">
-<link rel="stylesheet" href="../refinement.css?v=4">
-<script src="../navigation.js?v=nav-6" defer></script>
+<link rel="stylesheet" href="../home-v3.css?v=20">
+<link rel="stylesheet" href="../subpage-v2.css?v=18">
+<link rel="stylesheet" href="../refinement.css?v=6">
+<script src="../navigation.js?v=nav-7" defer></script>
 <script src="../ambient.js?v=5" defer></script>
-<script src="../feature-demos.js?v=1" defer></script>
+<script src="../feature-demos.js?v=2" defer></script>
 </head>
 <body class="home-page sub-page usecase-page usecase-page-concept-testing">
 <a class="skip-link" href="#main-content">Skip to content</a>
@@ -38,11 +38,11 @@
     <a class="brand" href="../index.html" translate="no"><img class="brand-logo" src="../assets/logo/aayvu-logo.svg" width="750" height="204" alt="Aayvu"><img class="brand-logo brand-logo-dark" src="../assets/logo/aayvu-logo-dark.svg" width="750" height="204" alt="Aayvu"></a>
 
     <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="primary-links">
-      <span></span><span></span>
+      <svg class="nav-menu-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg><svg class="nav-close-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
     </button>
 
     <div class="nav-links" id="primary-links">
-      <div class="drop"><button class="drop-trigger" type="button" aria-expanded="false" aria-controls="nav-use-cases">Use cases <span aria-hidden="true">⌄</span></button>
+      <div class="drop"><button class="drop-trigger" type="button" aria-expanded="false" aria-controls="nav-use-cases">Use cases <svg class="drop-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
         <div class="drop-menu" id="nav-use-cases" hidden>
           <a href="../usecases/brand-tracking.html"><svg class="drop-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 18V9m7 9V5m7 13v-7M3 21h18"/></svg><span>Brand tracking</span></a>
           <a href="../usecases/nps-csat.html"><svg class="drop-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 15a8 8 0 1 1 16 0m-8 0 4-5M7 19h10"/></svg><span>NPS &amp; CSAT</span></a>
@@ -54,7 +54,7 @@
           <a href="../usecases/employee-engagement.html"><svg class="drop-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 20v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm13 9v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg><span>Employee engagement</span></a>
         </div>
       </div>
-      <div class="drop"><button class="drop-trigger" type="button" aria-expanded="false" aria-controls="nav-features">Features <span aria-hidden="true">⌄</span></button>
+      <div class="drop"><button class="drop-trigger" type="button" aria-expanded="false" aria-controls="nav-features">Features <svg class="drop-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
         <div class="drop-menu" id="nav-features" hidden>
           <a href="../features/ai-editor.html"><svg class="drop-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19.5V8a3 3 0 0 1 3-3h7a3 3 0 0 1 3 3v5a3 3 0 0 1-3 3H8l-4 3.5ZM18 3l.7 1.8 2.3.7-2.3.7L18 8l-.7-1.8-2.3-.7 2.3-.7L18 3Z"/></svg><span>AI agent editor</span></a>
           <a href="../features/question-types.html"><svg class="drop-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h5m4 0h7M9 3v6M4 12h10m4 0h2m-6-3v6M4 18h2m4 0h10m-14-3v6"/></svg><span>Question types</span></a>
@@ -68,6 +68,7 @@
       <a href="../index.html#team">Team</a>
       <a href="../contact.html">Contact</a>
       <a class="mobile-signin" href="https://app.aayvu.io/login">Sign in</a>
+        <a class="mobile-access" href="../contact.html">Get early access</a>
     </div>
 
     <div class="nav-cta">
@@ -80,36 +81,34 @@
     </div>
   </div>
 </nav>
-<main id="main-content">
+<main id="main-content" tabindex="-1">
 <header class="detail-hero">
-  <canvas class="distortion-grid" data-distortion-grid aria-hidden="true"></canvas>
   <div class="wrap detail-hero-grid">
     <div class="detail-hero-copy rv in">
-      <div class="detail-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6m-5 3h4"/><path d="M8 14c-1.2-1-2-2.8-2-4.7a6 6 0 1 1 12 0c0 1.9-.8 3.7-2 4.7-.8.7-1 1.2-1 2H9c0-.8-.2-1.3-1-2Z"/></svg></div>
-      <h1>Concept testing</h1>
+      <div class="detail-title"><div class="detail-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6m-5 3h4"/><path d="M8 14c-1.2-1-2-2.8-2-4.7a6 6 0 1 1 12 0c0 1.9-.8 3.7-2 4.7-.8.7-1 1.2-1 2H9c0-.8-.2-1.3-1-2Z"/></svg></div><h1>Concept testing</h1></div>
       <p class="detail-sub">Build concept testing surveys with randomized exposure, diagnostics, and respondent-ready logic.</p>
       <div class="detail-actions">
         <a class="detail-button" href="../contact.html">Bring us a questionnaire <span>↗</span></a>
         <a href="../index.html#how">See the four-step process ↓</a>
       </div>
     </div>
-    <div class="detail-context rv in" aria-hidden="true"><div class="context-visual usecase-visual"><div class="question-carousel"><div class="question-card-track"><article class="uc-question-card"><div><span>01</span><b>Media choice</b></div><h3>Which concept feels most distinctive?</h3><div class="question-control"><span class='concept-tile'>A</span><span class='concept-tile on'>B</span><span class='concept-tile'>C</span></div></article><article class="uc-question-card"><div><span>02</span><b>Appeal rating</b></div><h3>How appealing is Concept B?</h3><div class="question-control"><span class='demo-scale'>1</span><span class='demo-scale'>2</span><span class='demo-scale'>3</span><span class='demo-scale on'>4</span><span class='demo-scale'>5</span></div></article><article class="uc-question-card"><div><span>03</span><b>MaxDiff</b></div><h3>Pick the strongest and weakest idea.</h3><div class="question-control"><span class='demo-option on'>Most · Simple</span><span class='demo-option'>Least · Familiar</span></div></article><article class="uc-question-card" aria-hidden="true"><div><span>01</span><b>Media choice</b></div><h3>Which concept feels most distinctive?</h3><div class="question-control"><span class='concept-tile'>A</span><span class='concept-tile on'>B</span><span class='concept-tile'>C</span></div></article></div></div></div></div>
+    <div class="detail-context rv in"><section class="context-visual usecase-visual" aria-label="Sample survey questions"><div class="preview-controls" hidden><button type="button" data-preview-step="-1" aria-label="Previous example">Previous</button><span role="status"></span><button type="button" data-preview-step="1" aria-label="Next example">Next</button></div><div class="question-card-track preview-track" tabindex="0" role="group" aria-label="Examples"><div class="uc-question-card"><p class="sample-kind">Media choice</p><h2>Which concept feels most distinctive?</h2><div class="question-control"><span class='concept-tile'>A</span><span class='concept-tile on'>B</span><span class='concept-tile'>C</span></div></div><div class="uc-question-card"><p class="sample-kind">Appeal rating</p><h2>How appealing is Concept B?</h2><div class="question-control"><span class='demo-scale'>1</span><span class='demo-scale'>2</span><span class='demo-scale'>3</span><span class='demo-scale on'>4</span><span class='demo-scale'>5</span></div></div><div class="uc-question-card"><p class="sample-kind">MaxDiff</p><h2>Pick the strongest and weakest idea.</h2><div class="question-control"><span class='demo-option on'>Most · Simple</span><span class='demo-option'>Least · Familiar</span></div></div></div></section></div>
   </div>
 </header>
 
 <section class="detail-story"><div class="wrap detail-story-grid">
-  <div class="detail-section-heading rv"><p><span>01</span> Survey programming</p><h2>Concept testing setup,<br>handled.</h2></div>
-  <div class="story-copy rv"><p>Concept tests are fiddly: randomized concept order, monadic or sequential exposure, diagnostics after each concept. It's exactly the kind of setup work researchers dread and programmers bill for.</p><p>The agent sets up the rotation and randomization, keeps each respondent's path clean, and lets you add another concept the morning of fieldwork.</p><div class="story-note"><span>Why it matters</span><b>Spend less time on setup and more time reviewing the research.</b></div></div>
+  <div class="detail-section-heading"><p>Survey programming</p><h2>Concept testing setup,<br>handled.</h2></div>
+  <div class="story-copy"><p>Concept tests are fiddly: randomized concept order, monadic or sequential exposure, diagnostics after each concept. It's exactly the kind of setup work researchers dread and programmers bill for.</p><p>The agent sets up the rotation and randomization, keeps each respondent's path clean, and lets you add another concept the morning of fieldwork.</p><div class="story-note"><span>Why it matters</span><b>Spend less time on setup and more time reviewing the research.</b></div></div>
 </div></section>
 <section class="detail-tools"><div class="wrap">
-  <div class="detail-section-heading detail-heading-row rv"><p><span>02</span> Study design</p><h2>What your concept tests<br>need.</h2></div>
-  <div class="detail-cards rv"><article><span>01</span><h3>Image & media</h3><p>Show the concept, pack, or stimulus.</p></article><article><span>02</span><h3>Rating</h3><p>Appeal, uniqueness, and relevance diagnostics.</p></article><article><span>03</span><h3>Ranking & MaxDiff</h3><p>Force choices between competing ideas.</p></article></div>
+  <div class="detail-section-heading detail-heading-row"><p>Study design</p><h2>What your concept tests<br>need.</h2></div>
+  <div class="detail-cards"><article><h3>Image & media</h3><p>Show the concept, pack, or stimulus.</p></article><article><h3>Rating</h3><p>Appeal, uniqueness, and relevance diagnostics.</p></article><article><h3>Ranking & MaxDiff</h3><p>Force choices between competing ideas.</p></article></div>
 </div></section>
 <section class="detail-outcomes"><div class="wrap">
-  <div class="detail-section-heading detail-heading-row rv"><p><span>03</span> Research outcomes</p><h2>Build concept tests<br>faster with Aayvu.</h2></div>
-  <div class="detail-cards rv"><article><span>01</span><h3>Randomization built in</h3><p>Concept order rotated without scripting.</p></article><article><span>02</span><h3>Same-day iterations</h3><p>Add a concept, re-field, no re-quote.</p></article><article><span>03</span><h3>Clean respondent paths</h3><p>Monadic or sequential — handled correctly.</p></article></div>
+  <div class="detail-section-heading detail-heading-row"><p>Research outcomes</p><h2>Build concept tests<br>faster with Aayvu.</h2></div>
+  <div class="detail-cards"><article><h3>Randomization built in</h3><p>Concept order rotated without scripting.</p></article><article><h3>Same-day iterations</h3><p>Add a concept, re-field, no re-quote.</p></article><article><h3>Clean respondent paths</h3><p>Monadic or sequential — handled correctly.</p></article></div>
 </div></section>
-<section class="detail-cta-band"><div class="wrap rv">
+<section class="detail-cta-band"><div class="wrap">
   <p>Start with the questionnaire you already have.</p>
   <h2>Turn it into a survey<br>that is ready to review.</h2>
   <a class="detail-button detail-button-light" href="../contact.html">Request early access <span>↗</span></a>
@@ -124,12 +123,5 @@
   </div>
   <div class="wrap footer-base"><span>© 2026 Aayvu. All rights reserved.</span><span>AI-powered research suite for research teams.</span></div>
 </footer>
-<script>
-if (location.search.indexOf('static=1') > -1) { document.write('<style>.rv{opacity:1!important;transform:none!important}</style>'); }
-(function(){var els=document.querySelectorAll('.rv');
-if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return;}
-var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}})},{threshold:.12});
-els.forEach(function(e){io.observe(e);});})();
-</script>
 </body>
 </html>

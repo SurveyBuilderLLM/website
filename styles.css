@@ -264,10 +264,6 @@ footer { border-top: 1px solid var(--line); padding: 56px 0 40px; background: #f
     cursor: pointer;
   }
   .nav-toggle:focus-visible { outline: 2px solid var(--brand); outline-offset: 3px; }
-  .nav-toggle span { display: block; width: 16px; height: 1.5px; background: currentColor; transition: transform .16s ease; }
-  .nav-toggle span + span { margin-top: -16px; }
-  .nav-toggle[aria-expanded='true'] span:first-child { transform: translateY(4px) rotate(45deg); }
-  .nav-toggle[aria-expanded='true'] span:last-child { transform: translateY(-4px) rotate(-45deg); }
   .nav-links {
     display: none;
     position: absolute;
