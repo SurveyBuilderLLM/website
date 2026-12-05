@@ -47,7 +47,7 @@
 @media (max-width: 520px) {
   .nav-inner.wrap { padding-inline: 12px; gap: 8px; }
   .nav-cta { gap: 6px; }
-  .nav .brand { font-size: 20px; }
+
   .nav-cta .btn { padding: 10px; font-size: 12px; }
   .nav-cta .text-link { font-size: 11px; white-space: nowrap; }
   .theme-toggle { flex-basis: 34px; width: 34px; height: 34px; }
