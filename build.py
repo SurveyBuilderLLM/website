@@ -11,11 +11,11 @@ NAV = """<a class="skip-link" href="#main-content">Skip to content</a>
     <a class="brand" href="../index.html" translate="no"><img class="brand-logo" src="../assets/logo/aayvu-logo.svg" width="750" height="204" alt="Aayvu"><img class="brand-logo brand-logo-dark" src="../assets/logo/aayvu-logo-dark.svg" width="750" height="204" alt="Aayvu"></a>
 
     <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="primary-links">
-      <span></span><span></span>
+      <svg class="nav-menu-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg><svg class="nav-close-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
     </button>
 
     <div class="nav-links" id="primary-links">
-      <div class="drop"><button class="drop-trigger" type="button" aria-expanded="false" aria-controls="nav-use-cases">Use cases <span aria-hidden="true">⌄</span></button>
+      <div class="drop"><button class="drop-trigger" type="button" aria-expanded="false" aria-controls="nav-use-cases">Use cases <svg class="drop-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
         <div class="drop-menu" id="nav-use-cases" hidden>
           <a href="../usecases/brand-tracking.html"><svg class="drop-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 18V9m7 9V5m7 13v-7M3 21h18"/></svg><span>Brand tracking</span></a>
           <a href="../usecases/nps-csat.html"><svg class="drop-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 15a8 8 0 1 1 16 0m-8 0 4-5M7 19h10"/></svg><span>NPS &amp; CSAT</span></a>
@@ -27,7 +27,7 @@ NAV = """<a class="skip-link" href="#main-content">Skip to content</a>
           <a href="../usecases/employee-engagement.html"><svg class="drop-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 20v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm13 9v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg><span>Employee engagement</span></a>
         </div>
       </div>
-      <div class="drop"><button class="drop-trigger" type="button" aria-expanded="false" aria-controls="nav-features">Features <span aria-hidden="true">⌄</span></button>
+      <div class="drop"><button class="drop-trigger" type="button" aria-expanded="false" aria-controls="nav-features">Features <svg class="drop-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
         <div class="drop-menu" id="nav-features" hidden>
           <a href="../features/ai-editor.html"><svg class="drop-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19.5V8a3 3 0 0 1 3-3h7a3 3 0 0 1 3 3v5a3 3 0 0 1-3 3H8l-4 3.5ZM18 3l.7 1.8 2.3.7-2.3.7L18 8l-.7-1.8-2.3-.7 2.3-.7L18 3Z"/></svg><span>AI agent editor</span></a>
           <a href="../features/question-types.html"><svg class="drop-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h5m4 0h7M9 3v6M4 12h10m4 0h2m-6-3v6M4 18h2m4 0h10m-14-3v6"/></svg><span>Question types</span></a>
@@ -41,6 +41,7 @@ NAV = """<a class="skip-link" href="#main-content">Skip to content</a>
       <a href="../index.html#team">Team</a>
       <a href="../contact.html">Contact</a>
       <a class="mobile-signin" href="https://app.aayvu.io/login">Sign in</a>
+        <a class="mobile-access" href="../contact.html">Get early access</a>
     </div>
 
     <div class="nav-cta">
@@ -108,13 +109,13 @@ USECASE_QUESTION_DEMOS = {
 }
 
 FEATURE_VISUALS = {
- "ai-editor": """<div class="feature-visual fv-agent"><div class="visual-bar agent-status"><span><i></i>Aayvu agent</span><b>Working in brand_tracker_Q3</b></div><div class="feature-loop agent-loop"><article class="loop-scene agent-scene"><div class="agent-user"><small>You</small><p>Only show Q8 to detractors.</p></div><div class="agent-assistant"><i>✳</i><div><small>Aayvu</small><p>I’ll add display logic to Q8 and test both paths.</p><div class="agent-tool"><b><span>✓</span> Updated display logic</b><em>Q7 is 0–6 → show Q8</em></div></div></div><div class="agent-compose">Message Aayvu <b>↗</b></div></article><article class="loop-scene agent-scene" style="--delay:3s"><div class="agent-user"><small>You</small><p>Add a screener for weekly shoppers.</p></div><div class="agent-assistant"><i>✳</i><div><small>Aayvu</small><p>Added. People who shop less often now exit through a polite screen-out.</p><div class="agent-tool"><b><span>✓</span> Added question and route</b><em>Q2 · frequency → screen-out</em></div></div></div><div class="agent-compose">Message Aayvu <b>↗</b></div></article><article class="loop-scene agent-scene" style="--delay:6s"><div class="agent-user"><small>You</small><p>Randomize concepts A, B, and C.</p></div><div class="agent-assistant"><i>✳</i><div><small>Aayvu</small><p>Done. I balanced the exposure order and kept each follow-up with its concept.</p><div class="agent-tool"><b><span>✓</span> Rotation tested</b><em>3 concepts · 6 valid paths</em></div></div></div><div class="agent-compose">Message Aayvu <b>↗</b></div></article></div></div>""",
- "question-types": """<div class="feature-visual fv-types"><div class="visual-bar"><span>Question library</span><b>Previewing live</b></div><div class="feature-loop type-feature-loop"><article class="loop-scene type-canvas"><nav><span class="active">Single select</span><span>Rating</span><span>Multi-select</span></nav><div><small>Question 4</small><h3>Which plan fits your team?</h3><p><i></i> Starter</p><p class="chosen"><i></i> Scale</p><p><i></i> Enterprise</p></div></article><article class="loop-scene type-canvas" style="--delay:3s"><nav><span>Single select</span><span class="active">Rating</span><span>Multi-select</span></nav><div><small>Question 5</small><h3>How easy was setup?</h3><div class="loop-rating"><i>1</i><i>2</i><i>3</i><i class="chosen">4</i><i>5</i></div><footer>Very difficult <span>Very easy</span></footer></div></article><article class="loop-scene type-canvas" style="--delay:6s"><nav><span>Single select</span><span>Rating</span><span class="active">Multi-select</span></nav><div><small>Question 6</small><h3>Which tools do you use?</h3><p class="chosen square"><i></i> Surveys</p><p><i></i> Interviews</p><p class="chosen square"><i></i> Analytics</p></div></article></div></div>""",
- "testing": """<div class="feature-visual fv-testing"><div class="visual-bar"><span>Automated QA</span><b>Scanning build</b></div><div class="feature-loop"><article class="loop-scene qa-scene file-scan"><div class="file-sheet"><b>DOCX</b><span></span><span></span><span></span><em></em></div><h3>Reading brand_tracker_Q3.docx</h3><p>40 questions · 11 logic rules · 6 validations</p></article><article class="loop-scene qa-scene" style="--delay:3s"><div class="test-path"><span>Q1</span><i></i><span>Q4</span><i></i><span>Q8</span><i></i><span>END</span><em></em></div><h3>Walking every respondent path</h3><p>Promoter, passive, and detractor routes</p></article><article class="loop-scene qa-scene" style="--delay:6s"><div class="logic-scan"><p><i>IF</i> Q7 ≤ 6 <b>Valid</b></p><p><i>SHOW</i> Q8 <b>Reachable</b></p><p><i>REQUIRE</i> Q8 <b>Passed</b></p><em></em></div><h3>Checking logic and validation</h3><p>0 conflicts found · ready for review</p></article></div></div>""",
- "themes": """<div class="feature-visual fv-themes"><div class="visual-bar"><span>Brand studio</span><b>Theme preview</b></div><div class="feature-loop"><article class="loop-scene theme-scene" style="--scene-accent:#345dc1"><div class="scene-swatches"><i></i><i></i><i></i><span>Acme blue</span></div><div class="theme-survey"><b>A</b><small>Question 4 of 8</small><h3>How satisfied are you?</h3><p><i>1</i><i>2</i><i class="on">3</i><i>4</i><i>5</i></p><button>Next</button></div></article><article class="loop-scene theme-scene" style="--delay:3s;--scene-accent:#28704f"><div class="scene-swatches"><i></i><i></i><i></i><span>Verdant green</span></div><div class="theme-survey"><b>V</b><small>Question 5 of 8</small><h3>Which benefit matters most?</h3><p class="theme-choice"><i class="on">Speed</i><i>Control</i><i>Price</i></p><button>Continue</button></div></article><article class="loop-scene theme-scene" style="--delay:6s;--scene-accent:#8f3f76"><div class="scene-swatches"><i></i><i></i><i></i><span>Studio plum</span></div><div class="theme-survey"><b>S</b><small>Question 6 of 8</small><h3>How likely are you to return?</h3><p><i>0</i><i>2</i><i>4</i><i class="on">8</i><i>10</i></p><button>Next</button></div></article></div></div>""",
- "translations": """<div class="feature-visual fv-translations"><div class="visual-bar"><span>Translation review</span><b>4 languages</b></div><div class="feature-loop loop-four"><article class="loop-scene language-focus"><small>English · Source</small><h3>How likely are you to recommend Northstar?</h3><div class="language-tabs"><span class="active"><b>🇺🇸</b>EN</span><span><b>🇪🇸</b>ES</span><span><b>🇫🇷</b>FR</span><span><b>🇮🇳</b>HI</span></div></article><article class="loop-scene language-focus" style="--delay:3s"><small>Spanish · Approved</small><h3>¿Qué probabilidad hay de que recomiende Northstar?</h3><div class="language-tabs"><span><b>🇺🇸</b>EN</span><span class="active"><b>🇪🇸</b>ES</span><span><b>🇫🇷</b>FR</span><span><b>🇮🇳</b>HI</span></div></article><article class="loop-scene language-focus" style="--delay:6s"><small>French · In review</small><h3>Quelle est la probabilité que vous recommandiez Northstar?</h3><div class="language-tabs"><span><b>🇺🇸</b>EN</span><span><b>🇪🇸</b>ES</span><span class="active"><b>🇫🇷</b>FR</span><span><b>🇮🇳</b>HI</span></div></article><article class="loop-scene language-focus" style="--delay:9s"><small>Hindi · Approved</small><h3>आप नॉर्थस्टार की सिफारिश करने की कितनी संभावना रखते हैं?</h3><div class="language-tabs"><span><b>🇺🇸</b>EN</span><span><b>🇪🇸</b>ES</span><span><b>🇫🇷</b>FR</span><span class="active"><b>🇮🇳</b>HI</span></div></article></div></div>""",
- "quotas": """<div class="feature-visual fv-quotas"><div class="visual-bar"><span>Brand tracker · Wave 3</span><b><i class="live-dot"></i>664 completes</b></div><div class="quota-board quota-moving"><header><span>Audience</span><span>Complete</span><span>Target</span></header><p><span>18–34 · New York</span><b>216</b><em>300</em><i><u></u></i></p><p><span>35+ · California</span><b>300</b><em>300</em><i><u></u></i></p><p><span>Women · South</span><b>148</b><em>240</em><i><u></u></i></p></div></div>""",
- "admin": """<div class="feature-visual fv-admin"><div class="visual-bar"><span>Acme Insights</span><b>Members</b></div><div class="feature-loop admin-loop loop-four"><article class="loop-scene admin-scene member-list-scene"><p class="selected"><span>SR</span><b>Sam Rivera<small>Researcher</small></b><i>›</i></p><p><span>MK</span><b>Mina Kapoor<small>Admin</small></b><i>›</i></p><p><span>JL</span><b>Jon Lee<small>Viewer</small></b><i>›</i></p></article><article class="loop-scene admin-scene" style="--delay:3s"><a class="member-back">← All members</a><div class="member-card"><span>SR</span><h3>Sam Rivera<small>Researcher · 2 projects</small></h3></div><div class="permission-editor"><p>Create surveys <i class="on"></i></p><p>Publish surveys <i class="on"></i></p><p>Manage members <i></i></p></div></article><article class="loop-scene admin-scene member-list-scene" style="--delay:6s"><p><span>SR</span><b>Sam Rivera<small>Researcher</small></b><i>›</i></p><p class="selected"><span>MK</span><b>Mina Kapoor<small>Admin</small></b><i>›</i></p><p><span>JL</span><b>Jon Lee<small>Viewer</small></b><i>›</i></p></article><article class="loop-scene admin-scene" style="--delay:9s"><a class="member-back">← All members</a><div class="member-card"><span>MK</span><h3>Mina Kapoor<small>Admin · all projects</small></h3></div><div class="permission-editor"><p>Create surveys <i class="on"></i></p><p>Publish surveys <i class="on"></i></p><p>Manage members <i class="on"></i></p></div></article></div></div>""",
+ "ai-editor": """<div class="feature-visual fv-agent"><div class="visual-bar agent-status"><span><i></i>Aayvu agent</span><b>Working in brand_tracker_Q3</b></div><div class="feature-loop agent-loop"><article class="loop-scene agent-scene"><div class="agent-user"><small>You</small><p>Only show Q8 to detractors.</p></div><div class="agent-assistant"><img class="agent-avatar" src="../assets/logo/aayvu-mark.svg" width="30" height="30" alt=""><div><small>Aayvu</small><p>I’ll add display logic to Q8 and test both paths.</p><div class="agent-tool"><b><span>✓</span> Updated display logic</b><em>Q7 is 0–6 → show Q8</em></div></div></div><div class="agent-compose">Message Aayvu <b>↗</b></div></article><article class="loop-scene agent-scene"><div class="agent-user"><small>You</small><p>Add a screener for weekly shoppers.</p></div><div class="agent-assistant"><img class="agent-avatar" src="../assets/logo/aayvu-mark.svg" width="30" height="30" alt=""><div><small>Aayvu</small><p>Added. People who shop less often now exit through a polite screen-out.</p><div class="agent-tool"><b><span>✓</span> Added question and route</b><em>Q2 · frequency → screen-out</em></div></div></div><div class="agent-compose">Message Aayvu <b>↗</b></div></article><article class="loop-scene agent-scene"><div class="agent-user"><small>You</small><p>Randomize concepts A, B, and C.</p></div><div class="agent-assistant"><img class="agent-avatar" src="../assets/logo/aayvu-mark.svg" width="30" height="30" alt=""><div><small>Aayvu</small><p>Done. I balanced the exposure order and kept each follow-up with its concept.</p><div class="agent-tool"><b><span>✓</span> Rotation tested</b><em>3 concepts · 6 valid paths</em></div></div></div><div class="agent-compose">Message Aayvu <b>↗</b></div></article></div></div>""",
+ "question-types": """<div class="feature-visual fv-types"><div class="visual-bar"><span>Question library</span><b>Previewing live</b></div><div class="feature-loop type-feature-loop"><article class="loop-scene type-canvas"><div class="type-options"><span class="active">Single select</span><span>Rating</span><span>Multi-select</span></div><div class="type-question"><small>Question 4</small><h2>Which plan fits your team?</h2><p><i></i> Starter</p><p class="chosen"><i></i> Scale</p><p><i></i> Enterprise</p></div></article><article class="loop-scene type-canvas"><div class="type-options"><span>Single select</span><span class="active">Rating</span><span>Multi-select</span></div><div class="type-question"><small>Question 5</small><h2>How easy was setup?</h2><div class="loop-rating"><i>1</i><i>2</i><i>3</i><i class="chosen">4</i><i>5</i></div><div class="scale-endpoints">Very difficult <span>Very easy</span></div></div></article><article class="loop-scene type-canvas"><div class="type-options"><span>Single select</span><span>Rating</span><span class="active">Multi-select</span></div><div class="type-question"><small>Question 6</small><h2>Which tools do you use?</h2><p class="chosen square"><i></i> Surveys</p><p><i></i> Interviews</p><p class="chosen square"><i></i> Analytics</p></div></article></div></div>""",
+ "testing": """<div class="feature-visual fv-testing"><div class="visual-bar"><span>Automated QA</span><b>Scanning build</b></div><div class="feature-loop"><article class="loop-scene qa-scene file-scan"><div class="file-sheet"><b>DOCX</b><span></span><span></span><span></span><em></em></div><h2>Reading brand_tracker_Q3.docx</h2><p>40 questions · 11 logic rules · 6 validations</p></article><article class="loop-scene qa-scene"><div class="test-path"><span>Q1</span><i></i><span>Q4</span><i></i><span>Q8</span><i></i><span>END</span><em></em></div><h2>Walking every respondent path</h2><p>Promoter, passive, and detractor routes</p></article><article class="loop-scene qa-scene"><div class="logic-scan"><p><i>IF</i> Q7 ≤ 6 <b>Valid</b></p><p><i>SHOW</i> Q8 <b>Reachable</b></p><p><i>REQUIRE</i> Q8 <b>Passed</b></p><em></em></div><h2>Checking logic and validation</h2><p>0 conflicts found · ready for review</p></article></div></div>""",
+ "themes": """<div class="feature-visual fv-themes"><div class="visual-bar"><span>Brand studio</span><b>Theme preview</b></div><div class="feature-loop"><article class="loop-scene theme-scene" style="--scene-accent:#345dc1"><div class="scene-swatches"><i></i><i></i><i></i><span>Acme blue</span></div><div class="theme-survey"><b>A</b><small>Question 4 of 8</small><h2>How satisfied are you?</h2><p><i>1</i><i>2</i><i class="on">3</i><i>4</i><i>5</i></p><span class="theme-survey-next">Next</span></div></article><article class="loop-scene theme-scene" style="--scene-accent:#28704f"><div class="scene-swatches"><i></i><i></i><i></i><span>Verdant green</span></div><div class="theme-survey"><b>V</b><small>Question 5 of 8</small><h2>Which benefit matters most?</h2><p class="theme-choice"><i class="on">Speed</i><i>Control</i><i>Price</i></p><span class="theme-survey-next">Continue</span></div></article><article class="loop-scene theme-scene" style="--scene-accent:#8f3f76"><div class="scene-swatches"><i></i><i></i><i></i><span>Studio plum</span></div><div class="theme-survey"><b>S</b><small>Question 6 of 8</small><h2>How likely are you to return?</h2><p><i>0</i><i>2</i><i>4</i><i class="on">8</i><i>10</i></p><span class="theme-survey-next">Next</span></div></article></div></div>""",
+ "translations": """<div class="feature-visual fv-translations"><div class="visual-bar"><span>Translation review</span><b>4 languages</b></div><div class="feature-loop loop-four"><article class="loop-scene language-focus"><small>English · Source</small><h2>How likely are you to recommend Northstar?</h2><div class="language-tabs"><span class="active"><b>🇺🇸</b>EN</span><span><b>🇪🇸</b>ES</span><span><b>🇫🇷</b>FR</span><span><b>🇮🇳</b>HI</span></div></article><article class="loop-scene language-focus"><small>Spanish · Approved</small><h2>¿Qué probabilidad hay de que recomiende Northstar?</h2><div class="language-tabs"><span><b>🇺🇸</b>EN</span><span class="active"><b>🇪🇸</b>ES</span><span><b>🇫🇷</b>FR</span><span><b>🇮🇳</b>HI</span></div></article><article class="loop-scene language-focus"><small>French · In review</small><h2>Quelle est la probabilité que vous recommandiez Northstar?</h2><div class="language-tabs"><span><b>🇺🇸</b>EN</span><span><b>🇪🇸</b>ES</span><span class="active"><b>🇫🇷</b>FR</span><span><b>🇮🇳</b>HI</span></div></article><article class="loop-scene language-focus"><small>Hindi · Approved</small><h2>आप नॉर्थस्टार की सिफारिश करने की कितनी संभावना रखते हैं?</h2><div class="language-tabs"><span><b>🇺🇸</b>EN</span><span><b>🇪🇸</b>ES</span><span><b>🇫🇷</b>FR</span><span class="active"><b>🇮🇳</b>HI</span></div></article></div></div>""",
+ "quotas": """<div class="feature-visual fv-quotas"><div class="visual-bar"><span>Brand tracker · Wave 3</span><b><i class="live-dot"></i>664 completes</b></div><div class="quota-board quota-moving"><header><span>Audience</span><span>Complete</span><span>Target</span></header><p><span>18–34 · New York</span><b>216</b><em>300</em><i><span class="quota-fill"></span></i></p><p><span>35+ · California</span><b>300</b><em>300</em><i><span class="quota-fill"></span></i></p><p><span>Women · South</span><b>148</b><em>240</em><i><span class="quota-fill"></span></i></p></div></div>""",
+ "admin": """<div class="feature-visual fv-admin"><div class="visual-bar"><span>Acme Insights</span><b>Members</b></div><div class="feature-loop admin-loop loop-four"><article class="loop-scene admin-scene member-list-scene"><p class="selected"><span>SR</span><b>Sam Rivera<small>Researcher</small></b><i>›</i></p><p><span>MK</span><b>Mina Kapoor<small>Admin</small></b><i>›</i></p><p><span>JL</span><b>Jon Lee<small>Viewer</small></b><i>›</i></p></article><article class="loop-scene admin-scene"><span class="member-back">← All members</span><div class="member-card"><span>SR</span><h2>Sam Rivera<small>Researcher · 2 projects</small></h2></div><div class="permission-editor"><p>Create surveys <i class="on"></i></p><p>Publish surveys <i class="on"></i></p><p>Manage members <i></i></p></div></article><article class="loop-scene admin-scene member-list-scene"><p><span>SR</span><b>Sam Rivera<small>Researcher</small></b><i>›</i></p><p class="selected"><span>MK</span><b>Mina Kapoor<small>Admin</small></b><i>›</i></p><p><span>JL</span><b>Jon Lee<small>Viewer</small></b><i>›</i></p></article><article class="loop-scene admin-scene"><span class="member-back">← All members</span><div class="member-card"><span>MK</span><h2>Mina Kapoor<small>Admin · all projects</small></h2></div><div class="permission-editor"><p>Create surveys <i class="on"></i></p><p>Publish surveys <i class="on"></i></p><p>Manage members <i class="on"></i></p></div></article></div></div>""",
 }
 
 ICON_PATHS = {
@@ -138,16 +139,28 @@ ICON_PATHS = {
 def detail_icon(slug):
     return f'<div class="detail-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">{ICON_PATHS[slug]}</svg></div>'
 
+def preview_controls():
+    return ('<div class="preview-controls" hidden>'
+            '<button type="button" data-preview-step="-1" aria-label="Previous example">Previous</button>'
+            '<span role="status"></span>'
+            '<button type="button" data-preview-step="1" aria-label="Next example">Next</button>'
+            '</div>')
+
 def usecase_visual(u):
-    cards = [
-        f'<article class="uc-question-card"><div><span>{i:02d}</span><b>{kind}</b></div><h3>{prompt}</h3><div class="question-control">{control}</div></article>'
-        for i, (kind, prompt, control) in enumerate(USECASE_QUESTION_DEMOS[u['slug']], 1)
-    ]
-    cards_html = ''.join(cards + [cards[0].replace('class="uc-question-card"', 'class="uc-question-card" aria-hidden="true"')])
-    return f'<div class="context-visual usecase-visual"><div class="question-carousel"><div class="question-card-track">{cards_html}</div></div></div>'
+    cards = ''.join(
+        f'<div class="uc-question-card"><p class="sample-kind">{kind}</p><h2>{prompt}</h2><div class="question-control">{control}</div></div>'
+        for kind, prompt, control in USECASE_QUESTION_DEMOS[u['slug']]
+    )
+    return (f'<section class="context-visual usecase-visual" aria-label="Sample survey questions">{preview_controls()}'
+            f'<div class="question-card-track preview-track" tabindex="0" role="group" aria-label="Examples">{cards}</div></section>')
 
 def feature_visual(f):
-    return FEATURE_VISUALS[f['slug']]
+    visual = FEATURE_VISUALS[f['slug']]
+    if 'feature-loop' not in visual:
+        return visual
+    visual = visual.replace('class="feature-loop', 'tabindex="0" role="group" aria-label="Examples" class="feature-loop preview-track', 1)
+    visual = visual.replace('><div tabindex="0"', f'>{preview_controls()}<div tabindex="0"', 1)
+    return visual
 
 def page(kind_label, slug, title, tagline, visual_html, sections_html):
     page_class = "feature-page" if kind_label == "Features" else "usecase-page"
@@ -183,67 +196,58 @@ def page(kind_label, slug, title, tagline, visual_html, sections_html):
 <title>{seo_title_html}</title>
 <link rel="icon" type="image/svg+xml" href="../assets/logo/aayvu-mark.svg">
 <script src="../theme.js?v=1"></script>
-<link rel="stylesheet" href="../styles.css?v=brand-1">
+<link rel="stylesheet" href="../styles.css?v=nav-7">
 <link rel="stylesheet" href="../theme.css?v=2">
-<link rel="stylesheet" href="../home-v3.css?v=18">
-<link rel="stylesheet" href="../subpage-v2.css?v=17">
-<link rel="stylesheet" href="../refinement.css?v=4">
-<script src="../navigation.js?v=nav-6" defer></script>
+<link rel="stylesheet" href="../home-v3.css?v=20">
+<link rel="stylesheet" href="../subpage-v2.css?v=18">
+<link rel="stylesheet" href="../refinement.css?v=6">
+<script src="../navigation.js?v=nav-7" defer></script>
 <script src="../ambient.js?v=5" defer></script>
-<script src="../feature-demos.js?v=1" defer></script>
+<script src="../feature-demos.js?v=2" defer></script>
 </head>
 <body class="home-page sub-page {page_class} {page_class}-{slug}">
 {NAV}
-<main id="main-content">
+<main id="main-content" tabindex="-1">
 <header class="detail-hero">
-  <canvas class="distortion-grid" data-distortion-grid aria-hidden="true"></canvas>
   <div class="wrap detail-hero-grid">
     <div class="detail-hero-copy rv in">
-      {detail_icon(slug)}
-      <h1>{title}</h1>
+      <div class="detail-title">{detail_icon(slug)}<h1>{title}</h1></div>
       <p class="detail-sub">{tagline}</p>
       <div class="detail-actions">
         <a class="detail-button" href="../contact.html">Bring us a questionnaire <span>↗</span></a>
         <a href="../index.html#how">See the four-step process ↓</a>
       </div>
     </div>
-    <div class="detail-context rv in" aria-hidden="true">{visual_html}</div>
+    <div class="detail-context rv in">{visual_html}</div>
   </div>
 </header>
 {sections_html}
-<section class="detail-cta-band"><div class="wrap rv">
+<section class="detail-cta-band"><div class="wrap">
   <p>Start with the questionnaire you already have.</p>
   <h2>Turn it into a survey<br>that is ready to review.</h2>
   <a class="detail-button detail-button-light" href="../contact.html">Request early access <span>↗</span></a>
 </div></section>
 </main>
 {FOOT}
-<script>
-if (location.search.indexOf('static=1') > -1) {{ document.write('<style>.rv{{opacity:1!important;transform:none!important}}</style>'); }}
-(function(){{var els=document.querySelectorAll('.rv');
-if(!('IntersectionObserver' in window)){{els.forEach(function(e){{e.classList.add('in')}});return;}}
-var io=new IntersectionObserver(function(es){{es.forEach(function(e){{if(e.isIntersecting){{e.target.classList.add('in');io.unobserve(e.target);}}}})}},{{threshold:.12}});
-els.forEach(function(e){{io.observe(e);}});}})();
-</script>
 </body>
 </html>"""
 
 def cards(items):
-    return '<div class="detail-cards rv">' + ''.join(
-        f'<article><span>{i:02d}</span><h3>{t}</h3><p>{d}</p></article>' for i, (t, d) in enumerate(items, 1)) + '</div>'
+    return '<div class="detail-cards">' + ''.join(
+        f'<article><h3>{t}</h3><p>{d}</p></article>' for t, d in items) + '</div>'
 
 def usecase_page(u):
     secs = f"""
 <section class="detail-story"><div class="wrap detail-story-grid">
-  <div class="detail-section-heading rv"><p><span>01</span> Survey programming</p><h2>{u['title']} setup,<br>handled.</h2></div>
-  <div class="story-copy rv">{''.join(f'<p>{p}</p>' for p in u['why_ai'])}<div class="story-note"><span>Why it matters</span><b>Spend less time on setup and more time reviewing the research.</b></div></div>
+  <div class="detail-section-heading"><p>Survey programming</p><h2>{u['title']} setup,<br>handled.</h2></div>
+  <div class="story-copy">{''.join(f'<p>{p}</p>' for p in u['why_ai'])}<div class="story-note"><span>Why it matters</span><b>Spend less time on setup and more time reviewing the research.</b></div></div>
 </div></section>
 <section class="detail-tools"><div class="wrap">
-  <div class="detail-section-heading detail-heading-row rv"><p><span>02</span> Study design</p><h2>What your {u['short']}<br>need.</h2></div>
+  <div class="detail-section-heading detail-heading-row"><p>Study design</p><h2>What your {u['short']}<br>need.</h2></div>
   {cards(u['qtypes'])}
 </div></section>
 <section class="detail-outcomes"><div class="wrap">
-  <div class="detail-section-heading detail-heading-row rv"><p><span>03</span> Research outcomes</p><h2>Build {u['short']}<br>faster with Aayvu.</h2></div>
+  <div class="detail-section-heading detail-heading-row"><p>Research outcomes</p><h2>Build {u['short']}<br>faster with Aayvu.</h2></div>
   {cards([(t, d) for t, d in u['why']])}
 </div></section>"""
     return page("Use cases", u['slug'], u['title'], u['tagline'], usecase_visual(u), secs)
@@ -251,20 +255,20 @@ def usecase_page(u):
 def feature_page(f):
     secs = f"""
 <section class="detail-story feature-story"><div class="wrap detail-story-grid">
-  <div class="detail-section-heading rv"><p><span>01</span> How {f['title'].lower()} works</p><h2>{f['depth_head']}</h2></div>
-  <div class="story-copy rv">{''.join(f'<p>{p}</p>' for p in f['depth'])}<div class="story-note"><span>{f['note_label']}</span><b>{f['note']}</b></div></div>
+  <div class="detail-section-heading"><p>How {f['title'].lower()} works</p><h2>{f['depth_head']}</h2></div>
+  <div class="story-copy">{''.join(f'<p>{p}</p>' for p in f['depth'])}<div class="story-note"><span>{f['note_label']}</span><b>{f['note']}</b></div></div>
 </div></section>
 <section class="feature-benefits" id="why-it-matters"><div class="wrap">
-  <div class="detail-section-heading detail-heading-row rv"><p><span>02</span> Benefits for research teams</p><h2>{f['benefit_head']}</h2></div>
-  <div class="feature-benefit-grid rv">{''.join(f'<article><span>{i:02d}</span><h3>{t}</h3><p>{d}</p></article>' for i, (t, d) in enumerate(f['benefits'], 1))}</div>
+  <div class="detail-section-heading detail-heading-row"><p>Benefits for research teams</p><h2>{f['benefit_head']}</h2></div>
+  <div class="feature-benefit-grid">{''.join(f'<article><h3>{t}</h3><p>{d}</p></article>' for t, d in f['benefits'])}</div>
 </div></section>
 <section class="feature-workflow" id="in-practice"><div class="wrap feature-workflow-layout">
-  <div class="detail-section-heading rv"><p><span>03</span> Workflow</p><h2>{f['workflow_head']}</h2><p class="workflow-intro">{f['workflow_intro']}</p></div>
-  <ol class="feature-step-list rv">{''.join(f'<li><span>{i:02d}</span><div><h3>{t}</h3><p>{d}</p></div></li>' for i, (t, d) in enumerate(f['workflow'], 1))}</ol>
+  <div class="detail-section-heading"><p>Workflow</p><h2>{f['workflow_head']}</h2><p class="workflow-intro">{f['workflow_intro']}</p></div>
+  <ol class="feature-step-list">{''.join(f'<li><span>{i:02d}</span><div><h3>{t}</h3><p>{d}</p></div></li>' for i, (t, d) in enumerate(f['workflow'], 1))}</ol>
 </div></section>
 <section class="detail-tools" id="capabilities"><div class="wrap">
-  <div class="detail-section-heading detail-heading-row rv"><p><span>04</span> Capabilities</p><h2>{f['included_head']}</h2></div>
-  <div class="feature-ledger rv">{''.join(f'<article><span>{i:02d}</span><h3>{t}</h3><p>{d}</p></article>' for i, (t, d) in enumerate(f['includes'], 1))}</div>
+  <div class="detail-section-heading detail-heading-row"><p>Capabilities</p><h2>{f['included_head']}</h2></div>
+  <div class="feature-ledger">{''.join(f'<article><h3>{t}</h3><p>{d}</p></article>' for t, d in f['includes'])}</div>
 </div></section>"""
     return page("Features", f['slug'], f['title'], f['tagline'], feature_visual(f), secs)
 
