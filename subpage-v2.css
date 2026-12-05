@@ -23,7 +23,7 @@
 .sub-page h1,
 .sub-page h2,
 .sub-page h3,
-.sub-page .brand { font-family: var(--aayvu-font-display); }
+
 .sub-page * { box-sizing: border-box; }
 .sub-page::before {
   content: '';

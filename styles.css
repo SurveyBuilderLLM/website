@@ -59,8 +59,12 @@ img { max-width: 100%; }
 .nav { position: sticky; top: 0; z-index: 50; backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px);
   background: rgba(250,249,246,.82); border-bottom: 1px solid var(--line); }
 .nav-inner { display: flex; align-items: center; justify-content: space-between; height: 68px; }
-.brand { font-family: 'Outfit', sans-serif; font-weight: 700; font-size: 22px; letter-spacing: -0.01em; color: var(--ink); }
-.brand .star { color: var(--brand); }
+.brand { display: inline-flex; width: fit-content; border-radius: 4px; }
+.brand-logo { display: block; height: 28px; width: auto; }
+.brand-logo-dark,
+[data-theme='dark'] .brand-logo { display: none; }
+[data-theme='dark'] .brand-logo-dark { display: block; }
+.footer-brand .brand-logo { height: 34px; }
 .nav-links { display: flex; gap: 30px; align-items: center; font-size: 14.5px; color: var(--ink-55); }
 .nav-links a:hover { color: var(--ink); }
 .nav-links a.active { color: var(--ink); font-weight: 600; }

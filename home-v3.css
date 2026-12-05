@@ -82,8 +82,7 @@ body.home-page.cursor-active::after { opacity: 1; }
 
 .home-page h1,
 .home-page h2,
-.home-page h3,
-.home-page .brand {
+.home-page h3 {
   color: inherit;
   font-family: var(--aayvu-font-display);
   letter-spacing: -.035em;
@@ -128,8 +127,8 @@ body.home-page.cursor-active::after { opacity: 1; }
 }
 
 .home-page .nav-inner { height: 72px; gap: 34px; }
-.home-page .brand { font-size: 25px; font-weight: 800; line-height: 1.3; }
-.home-page .brand-mark { margin-left: 3px; color: var(--home-accent); font-size: .72em; }
+
+
 
 .home-page .nav-links {
   display: flex;
@@ -539,7 +538,7 @@ body.home-page.cursor-active::after { opacity: 1; }
 .chat-message-user p { border-radius: 15px 15px 3px 15px; padding: 11px 14px; background: var(--home-ink); color: var(--home-paper); }
 .chat-message-agent { max-width: 92%; color: var(--home-muted); }
 .chat-message-agent > div { min-width: 0; }
-.chat-avatar { display: grid; place-items: center; width: 28px; height: 28px; flex: 0 0 28px; border-radius: 50%; background: var(--home-accent); color: #fff; font-style: normal; font-size: 11px; }
+.chat-avatar { display: block; width: 28px; height: 28px; flex: 0 0 28px; border-radius: 50%; padding: 4px; background: var(--home-paper-2); }
 .chat-tool { margin-top: 12px; border: 1px solid var(--home-line); border-radius: 8px; padding: 10px 11px; background: var(--home-surface); }
 .chat-tool span { display: flex; gap: 7px; align-items: center; color: var(--home-ink); font-size: 12px; font-weight: 700; }
 .chat-tool span i { color: var(--home-ok); font-style: normal; }
@@ -694,7 +693,7 @@ body.contact-page { --home-paper: #f7f8f8; --home-paper-2: #ecefef; --home-surfa
 .footer-main { display: grid; grid-template-columns: 1.6fr repeat(3, 1fr); gap: 50px; }
 .footer-main > div { display: flex; flex-direction: column; align-items: flex-start; gap: 9px; }
 .footer-main > div:first-child { gap: 18px; }
-.footer-brand { font-size: 33px !important; }
+
 .footer-main > div:first-child p { color: var(--home-muted); font-size: 22px; font-weight: 600; line-height: 1.3; }
 .footer-main h2 { margin: 4px 0 12px; color: var(--home-faint); font-family: 'Manrope', system-ui, sans-serif; font-size: 12px; font-weight: 600; letter-spacing: .13em; text-transform: uppercase; }
 .footer-main a:not(.brand) { color: var(--home-muted); font-size: 13px; transition: color 150ms ease; }

@@ -25,8 +25,7 @@ body.home-page {
 
 .home-page h1,
 .home-page h2,
-.home-page h3,
-.home-page .brand {
+.home-page h3 {
   font-family: var(--aayvu-font-display);
   font-variation-settings: 'CRSV' 0, 'SHRP' 75;
 }
@@ -51,9 +50,8 @@ body.home-page {
   .home-page .drop-trigger { height: 62px; }
 }
 
-.home-page .brand { letter-spacing: -.035em; }
-.home-page .brand-mark { display: inline-grid; place-items: center; width: 16px; height: 16px; margin-left: 5px; border-radius: 5px; background: var(--home-accent); color: #fff; font-size: 0; vertical-align: 2px; transform: rotate(8deg); }
-.home-page .brand-mark::after { content: '✦'; font-size: 12px; transform: rotate(-8deg); }
+
+
 
 .home-page .button,
 .home-page .btn { border-radius: 10px; }
