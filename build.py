@@ -10,7 +10,7 @@ NAV = """<a class="skip-link" href="#main-content">Skip to content</a>
   <div class="wrap nav-inner">
     <a class="brand" href="../index.html" translate="no">aayvu<span class="brand-mark" aria-hidden="true">✳</span></a>
 
-    <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-links">
+    <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="primary-links">
       <span></span><span></span>
     </button>
 
@@ -187,7 +187,7 @@ def page(kind_label, slug, title, tagline, visual_html, sections_html):
 <link rel="stylesheet" href="../home-v3.css?v=16">
 <link rel="stylesheet" href="../subpage-v2.css?v=16">
 <link rel="stylesheet" href="../refinement.css?v=3">
-<script src="../navigation.js?v=nav-5" defer></script>
+<script src="../navigation.js?v=nav-6" defer></script>
 <script src="../ambient.js?v=5" defer></script>
 <script src="../feature-demos.js?v=1" defer></script>
 </head>

@@ -22,9 +22,14 @@
     item.trigger.setAttribute('aria-expanded', 'true');
   }
 
+  const wideLayout = window.matchMedia('(min-width: 961px)');
+
   dropdowns.forEach(item => {
-    item.drop.addEventListener('mouseenter', () => open(item));
-    item.drop.addEventListener('mouseleave', () => {
+    item.drop.addEventListener('pointerenter', event => {
+      if (event.pointerType === 'mouse' && wideLayout.matches) open(item);
+    });
+    item.drop.addEventListener('pointerleave', event => {
+      if (event.pointerType !== 'mouse' || !wideLayout.matches) return;
       clearTimeout(item.timer);
       // Allow diagonal movement and brief excursions beyond the menu edge.
       item.timer = setTimeout(() => {
@@ -49,7 +54,7 @@
       if (!item.drop.contains(event.relatedTarget)) close(item);
     });
     item.drop.addEventListener('keydown', event => {
-      if (event.key === 'Escape') {
+      if (event.key === 'Escape' && !item.menu.hidden) {
         event.preventDefault();
         close(item);
         item.trigger.focus();
@@ -62,17 +67,21 @@
       if (!item.drop.contains(event.target)) close(item);
     });
   });
-})();
 
-// Mobile menu: full-width panel under the header, body scroll locked while open.
-(() => {
+  // Mobile menu: full-width panel under the header.
   const toggle = document.querySelector('.nav-toggle');
   const links = document.getElementById('primary-links');
   const nav = document.querySelector('.nav');
   if (!toggle || !links || !nav) return;
 
   function set(open) {
-    if (open) document.documentElement.style.setProperty('--nav-h', Math.round(nav.getBoundingClientRect().bottom) + 'px');
+    if (open) {
+      const bounds = nav.getBoundingClientRect();
+      nav.style.setProperty('--nav-h', Math.round(bounds.height) + 'px');
+      nav.style.setProperty('--nav-bottom', Math.round(bounds.bottom) + 'px');
+    } else {
+      dropdowns.forEach(close);
+    }
     toggle.setAttribute('aria-expanded', String(open));
     toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
     links.classList.toggle('mobile-open', open);
@@ -80,9 +89,20 @@
   }
 
   toggle.addEventListener('click', () => set(toggle.getAttribute('aria-expanded') !== 'true'));
-  links.addEventListener('click', event => { if (event.target.closest('a')) set(false); });
-  document.addEventListener('keydown', event => {
-    if (event.key === 'Escape' && links.classList.contains('mobile-open')) { set(false); toggle.focus(); }
+  document.addEventListener('click', event => {
+    if (links.classList.contains('mobile-open') && (!nav.contains(event.target) || event.target.closest('.nav a'))) set(false);
   });
-  window.matchMedia('(min-width: 961px)').addEventListener('change', event => { if (event.matches) set(false); });
+  nav.addEventListener('focusout', event => {
+    if (event.relatedTarget && !nav.contains(event.relatedTarget)) set(false);
+  });
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && !event.defaultPrevented && links.classList.contains('mobile-open')) {
+      set(false);
+      toggle.focus();
+    }
+  });
+  wideLayout.addEventListener('change', event => {
+    if (event.matches) set(false);
+    else dropdowns.forEach(close);
+  });
 })();
