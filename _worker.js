@@ -7,8 +7,13 @@ export default {
       return Response.redirect(url.toString(), 308);
     }
 
-    if ((request.method === 'GET' || request.method === 'HEAD') && url.pathname.startsWith('/f/')) {
+    if ((request.method === 'GET' || request.method === 'HEAD') && url.pathname === '/f/early-access') {
       url.hostname = 'surveys.cv';
+      return Response.redirect(url.toString(), 308);
+    }
+
+    if ((request.method === 'GET' || request.method === 'HEAD') && url.pathname.startsWith('/f/')) {
+      url.hostname = 'app.aayvu.io';
       return Response.redirect(url.toString(), 308);
     }
 
