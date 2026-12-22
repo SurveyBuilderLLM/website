@@ -57,6 +57,11 @@ content or shared navbar template.
 - `contact.html` — Contact: embedded early-access survey, onboarding details, and FAQ
 - `styles.css` — shared brand foundations and layout primitives
 
+The contact page currently opens its early-access survey on
+`app.aayvu.io/f/early-access` and embeds `/f/early-access` through the website
+Worker. Verify the slug and embed behavior on `surveys.cv` before changing
+these production links as part of the respondent service cutover.
+
 ## Brand source (light theme — current)
 Light theme matches the product's actual light theme (`ui/src/app/themes.css`,
 `data-theme="light"`): warm off-white #faf9f6, ink #29241e, amber brand
