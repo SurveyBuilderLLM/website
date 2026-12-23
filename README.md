@@ -17,6 +17,11 @@ Cloudflare Pages build settings:
 
 The Pages project serves `aayvu.io`, `www.aayvu.io`, and `web.aayvu.io`.
 `aayvu.io` is the canonical hostname used in page metadata.
+The contact page's direct link and iframe load the `early-access` form from
+`https://surveys.cv/f/early-access`. The website Worker redirects the old
+`/f/early-access` GET route there while preserving query parameters. The
+survey gateway currently allows this contact form only; general survey share
+links remain on the legacy origin until the broader release gates pass.
 
 ## Current homepage direction (2026-10-01)
 
